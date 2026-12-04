@@ -1,0 +1,13 @@
+{
+  "name": "unleash",
+  "owner": {
+    "name": "bevdam"
+  },
+  "plugins": [
+    {
+      "name": "unleash",
+      "source": "./",
+      "description": "Explore, Develop and Resolve: three composable skills for independent progress."
+    }
+  ]
+}

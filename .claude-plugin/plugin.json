@@ -1,0 +1,18 @@
+{
+  "name": "unleash",
+  "description": "Three agent skills for autonomous discovery, development and meaningful closure.",
+  "version": "0.3.0",
+  "author": {
+    "name": "bevdam"
+  },
+  "homepage": "https://github.com/bevdam/unleash",
+  "repository": "https://github.com/bevdam/unleash",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "autonomy",
+    "discovery",
+    "development",
+    "resolution"
+  ]
+}
